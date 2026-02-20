@@ -19,6 +19,9 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Sobha Sector 63A Gurgaon",
   description: "New Launch Luxury Apartments",
+  icons: {
+    icon: "/sobha-icon.svg",
+  },
 };
 
 export default function RootLayout({
